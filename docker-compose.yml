@@ -5,7 +5,7 @@ services:
     image: mysql:8.0
     container_name: personalized_learning_mysql
     environment:
-      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:-Murali@2005}
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:}
       MYSQL_DATABASE: learning_platform_db
     ports:
       - "3306:3306"
