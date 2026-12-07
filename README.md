@@ -62,16 +62,7 @@ npm run dev
 
 ---
 
-## 👤 Demo Login Credentials
 
-* **Student Account:**
-  * **Email:** `rahul@student.com`
-  * **Password:** `admin123`
-* **Admin Account:**
-  * **Email:** `admin@platform.com`
-  * **Password:** `admin123`
-
----
 
 ## 🔄 End-to-End Live Demonstration Flow
 
